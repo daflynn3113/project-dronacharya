@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================================
+# Project Dronacharya - Google Cloud, Web & Flutter Additions
+# ==========================================================
+
+# Google Cloud & Firebase Secrets (NEVER COMMIT)
+.env.*
+*service-account*.json
+*credentials*.json
+google-services.json
+GoogleService-Info.plist
+*.pem
+*.key
+
+# Web / Next.js
+node_modules/
+.next/
+out/
+
+# Flutter / Mobile & Desktop Widgets
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.apk
+*.aab
+*.ipa
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
