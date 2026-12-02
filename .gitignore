@@ -252,3 +252,8 @@ out/
 # OS Artifacts
 .DS_Store
 Thumbs.db
+ 
+dronacharya_local.db 
+*.db-journal 
+*.db-wal 
+*.db-shm
