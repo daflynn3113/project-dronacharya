@@ -1,0 +1,27 @@
+
+git add .
+git commit -m "feat: add daily chat to restart collaboration with Gemini tomorrow 2026-12-03 post 10.15 AM"
+git push origin main
+
+===========================================================================
+100% Online Home Schooling & University Platform called Project Dronacharya
+===========================================================================
+2026-12-01 and 2026-12-02
+
+I want to build a K-12 to Higher Education School & University Level platform for the World which can be accessed in all countries including the Global South, USA, UK, Europe, Asia, Australia, New Zealand so that this has High Availability, High Response Time, and automatic Concurrent User Load Balancing features. Teachers / Tutors, Students, Parents / Guardians access must be available. This should have an Android & iOS app, Windows & Mac OS Widgets, YouTube / WhatsApp, Google / Gmail Integrations and scope for AI Integration in future for Courseware Development, Automated Workflows between all involved stakeholders so that students can study 100% online from anywhere in the world.
+
+2026-12-03
+
+Hi, I'm picking up work on Project Dronacharya (daflynn3113/project-dronacharya) on my Windows workstation at E:\My_Old_Documents\Github\Projects\project-dronacharya (Python 3.12 .venv, FastAPI/SQLAlchemy backend, local SQLite dronacharya_local.db, setup_dronacharya.py, scaffold.py, GitHub Actions regression workflow, and Terraform/Docker setup).
+
+Here is my latest repository structure (with .venv/ and cache noise trimmed if needed):
+[Paste the updated tree output from fl.txt here]
+
+Current baseline / status as of Dec 3, 2026:
+- [Summarise what you finished before the limit, e.g., commits pushed, deployment/test status, or Phase 1 docs]
+
+Today's goal (starting after 10:15 AM IST):
+- [State your next specific task, e.g., run regression tests, deploy to Google Cloud, or work on BRD/SRS/TSD/RTM]
+
+Let's start with [first concrete step], and keep responses grounded in the files and details I share.
+
